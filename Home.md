@@ -4,7 +4,7 @@ The 3D viewport when displaying a lot of polygons, or having to deal with severa
 
 Here is a Gif of the addon working
 
-![GIF](https://filedn.com/l1cLtWLFxuk7RgOfhLQBgzu/tumblr%20samytichadou/images/playblaster.gif)
+[img]https://filedn.com/l1cLtWLFxuk7RgOfhLQBgzu/tumblr%20samytichadou/images/playblaster.gif[/img]
 
 
 WARNING : 
